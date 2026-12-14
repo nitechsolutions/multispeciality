@@ -7,7 +7,7 @@ import { X, } from "lucide-react";
 import { useAppointment } from "./appointment/AppointmentProvider";
 
 export default function CampaignPopup() {
-  const [isOpen, setIsOpen] = useState(true);  
+  const [isOpen, setIsOpen] = useState(false);  
   const { openAppointment } = useAppointment();
 
   const closePopup = () => {

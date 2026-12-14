@@ -316,13 +316,21 @@ export default function Footer() {
 
       {/* Bottom */}
 
-      <div className="border-t border-white/10">
+      <div className="border-t grid sm:grid-cols-2 items-center justify-center  border-white/10">
 
         <div className="m-auto w-full text-center  gap-5 px-6 py-2 ">
 
           <p className="text-center text-xs text-slate-400 ">
             © {new Date().getFullYear()} MT Hospital. All Rights Reserved.
           </p>
+
+        </div>
+        <div className="m-auto w-full text-center flex gap-2 px-6 py-2 ">
+
+          <p className="text-center text-xs text-slate-400 ">
+            Happily Developed by
+          </p>
+          <Link target="_blank"  href='https://nitechsolutionz.vercel.app/' className="text-xs font-bold text-slate-300 ">NiTech Solutionz</Link>
 
         </div>
 
